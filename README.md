@@ -4,6 +4,29 @@ Kolo is a browser-based video calling application for two people. You can create
 
 The application uses WebRTC for video and audio communication. All media is encrypted directly in the browser using an additional end-to-end encryption layer. The encryption key is generated locally and shared through the invitation link.
 
+<p align="center">
+  <img src="screens/01-home.png" alt="Home" width="24%">
+  <img src="screens/02-new-meeting.png" alt="New meeting" width="24%">
+  <img src="screens/05-room-ready.png" alt="Room ready" width="24%">
+  <img src="screens/09-call.png" alt="Call" width="24%">
+</p>
+
+<details>
+<summary>More screenshots</summary>
+<br>
+<p align="center">
+  <img src="screens/04-settings.png" alt="Settings" width="32%">
+  <img src="screens/11-call-controls.png" alt="Call controls" width="32%">
+  <img src="screens/13-call-ended.png" alt="Call ended" width="32%">
+</p>
+<p align="center">
+  <img src="screens/14-mobile-home.png" alt="Mobile home" width="18%">
+  <img src="screens/15-mobile-new-meeting.png" alt="Mobile new meeting" width="18%">
+  <img src="screens/16-mobile-room-ready.png" alt="Mobile room ready" width="18%">
+  <img src="screens/17-mobile-call.png" alt="Mobile call" width="18%">
+</p>
+</details>
+
 ## Features
 
 - Create a room with one click.
